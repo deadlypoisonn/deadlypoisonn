@@ -16,3 +16,5 @@ POISON OF PT ! -
 LORD X OF THE TEMPIST ! - 
 <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST 
 ! 
+
+i do NOT support diddymoomo im just a poison fictkin. ok? ok. im jsut there :( im cool ok :( int unless stated otherwise. plea  se     . w2i usually bc im offtab ok
